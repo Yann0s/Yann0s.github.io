@@ -1,0 +1,24 @@
+title: Mon blog
+description: Notes, tutoriels et retours d'expérience.
+author: Yann
+lang: fr-FR
+# Pour un site de projet (https://<user>.github.io/<repo>), mettre baseurl: "/<repo>".
+# Pour un site utilisateur (dépôt <user>.github.io), laisser vide.
+baseurl: ""
+url: ""   # ex. "https://<user>.github.io"
+
+theme: minima
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+minima:
+  date_format: "%d/%m/%Y"
+
+exclude:
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - README.md
