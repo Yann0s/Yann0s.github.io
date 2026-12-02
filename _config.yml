@@ -5,7 +5,7 @@ lang: fr-FR
 # Pour un site de projet (https://<user>.github.io/<repo>), mettre baseurl: "/<repo>".
 # Pour un site utilisateur (dépôt <user>.github.io), laisser vide.
 baseurl: ""
-url: ""   # ex. "https://<user>.github.io"
+url: "https://yann0s.github.io"
 
 theme: minima
 permalink: /:year/:month/:day/:title/
