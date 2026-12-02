@@ -1,41 +1,378 @@
-Règles de Confidentialité – [yt-publish]  
-Dernière mise à jour : [02/12/2026]  
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Règles de Confidentialité | yt-publish</title>
+  <style>
+    :root {
+      color-scheme: light dark;
 
-L’application [yt-publish] (ci-après "l'Application") s'engage à protéger la vie privée de ses utilisateurs. Ces Règles de Confidentialité décrivent comment nous accédons, collectons, utilisons et protégeons vos données dans le cadre de votre utilisation des services de l'Application et de son intégration avec les services d'API de YouTube.
+      --bg-light: #f8fafc;
+      --bg-dark: #0f172a;
+      --surface-light: #ffffff;
+      --surface-dark: #1e293b;
+      --surface-muted-light: #f1f5f9;
+      --surface-muted-dark: #273449;
 
-En utilisant l’Application, vous acceptez les pratiques décrites dans les présentes Règles de Confidentialité ainsi que les Conditions d'utilisation de YouTube .  
+      --text-light: #0f172a;
+      --text-dark: #f1f5f9;
+      --text-muted-light: #475569;
+      --text-muted-dark: #cbd5e1;
 
-1. Services d'API YouTube et Conditions Générales
-L’Application utilise les services d'API officiels de YouTube (YouTube API Services) pour permettre l'interaction et la publication de contenus sur votre chaîne YouTube.
+      --border-light: #cbd5e1;
+      --border-dark: #475569;
 
-En utilisant l’Application, vous acceptez d'être lié par :
+      --accent-light: #b91c1c;
+      --accent-dark: #fca5a5;
+      --link-light: #1d4ed8;
+      --link-dark: #93c5fd;
+      --focus-light: #1d4ed8;
+      --focus-dark: #93c5fd;
 
-Les Conditions d'utilisation de YouTube (YouTube Terms of Service) .
-Les règles de traitement des données de Google décrites dans les Règles de confidentialité de Google .  
-2. Données collectées et accédées
-Dans le cadre du fonctionnement de l'Application et via l'authentification sécurisée Google OAuth, nous pouvons accéder aux données suivantes de votre compte Google / YouTube :
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --surface-muted: var(--surface-muted-light);
+      --text: var(--text-light);
+      --text-muted: var(--text-muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+      --link: var(--link-light);
+      --focus: var(--focus-light);
+    }
 
-Informations d'identification de la chaîne : Nom de la chaîne, identifiant unique de la chaîne (Channel ID), avatar, et statistiques publiques (nombre d'abonnés, nombre de vidéos).
-Gestion des vidéos : [Optionnel - À adapter selon vos scopes : Par exemple : l'accès aux métadonnées des vidéos, aux playlists ou l'autorisation d'importer (uploader) des fichiers vidéo sur votre propre chaîne.]
-Jetons d'authentification (Tokens) : Les jetons d'accès (Access & Refresh Tokens) générés de manière sécurisée par Google pour maintenir la connexion et exécuter les actions que vous demandez.
-Important : L’Application ne vous demandera jamais et ne stockera jamais vos mots de passe Google ou YouTube.  
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --surface-muted: var(--surface-muted-dark);
+        --text: var(--text-dark);
+        --text-muted: var(--text-muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+        --link: var(--link-dark);
+        --focus: var(--focus-dark);
+      }
+    }
 
-3. Utilisation des données
-Les données collectées sont utilisées exclusivement pour :
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --surface-muted: light-dark(var(--surface-muted-light), var(--surface-muted-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --link: light-dark(var(--link-light), var(--link-dark));
+        --focus: light-dark(var(--focus-light), var(--focus-dark));
+      }
+    }
 
-Assurer le fonctionnement technique et la liaison entre l’Application et votre chaîne YouTube.
-Permettre [indiquez l'action principale, ex: la publication et la planification automatisées de vos vidéos sur votre chaîne].
-Authentifier de manière sécurisée vos requêtes vers l'API YouTube.
-Nous ne vendons, ne louons et ne partageons pas vos données ou les données de l'API YouTube à des tiers, à des fins publicitaires ou de profilage.  
+    @media (prefers-contrast: more) {
+      :root {
+        --border-light: #475569;
+        --border-dark: #cbd5e1;
+        --text-muted-light: #1e293b;
+        --text-muted-dark: #f8fafc;
+      }
+    }
 
-4. Stockage et Sécurité des Données
-Sécurité : Vos jetons d'autorisation (OAuth Tokens) sont chiffrés et stockés de manière hautement sécurisée.
-Conservation des données : Vos données d'API YouTube ne sont pas conservées indéfiniment. En conformité avec les politiques de YouTube, aucune donnée d'API YouTube n'est conservée au-delà de 30 jours sans être rafraîchie ou mise à jour.  
-5. Révocation des accès et suppression des données
-Vous conservez à tout moment le contrôle total des accès accordés à l’Application :
+    @media (forced-colors: active) {
+      :root {
+        --bg: Canvas;
+        --surface: Canvas;
+        --surface-muted: Canvas;
+        --text: CanvasText;
+        --text-muted: CanvasText;
+        --border: CanvasText;
+        --accent: CanvasText;
+        --link: LinkText;
+        --focus: Highlight;
+      }
+    }
 
-Révocation des accès via Google : Vous pouvez révoquer l'accès de l’Application à votre compte YouTube à tout moment en accédant à la page des Paramètres de sécurité de votre compte Google .
-Suppression des données : Si vous déconnectez votre compte de l’Application ou si vous révoquez l'accès via Google, l’ensemble de vos jetons d'autorisation et des métadonnées de votre chaîne stockés dans nos bases de données seront immédiatement et définitivement supprimés sous 30 jours.  
-6. Contact
-Pour toute question concernant ces règles de confidentialité ou pour demander la suppression de vos données, vous pouvez nous contacter à l'adresse e-mail suivante :
-📧 [yann.ribemont@gmail.com]
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      accent-color: var(--accent);
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      margin: 0;
+      padding: clamp(1rem, 3vw, 2.5rem) 1rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      text-align: start;
+      overflow-wrap: break-word;
+    }
+
+    .page {
+      max-width: 75ch;
+      margin-inline: auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: clamp(1.5rem, 4vw, 3rem);
+    }
+
+    .page-header {
+      padding-block-end: 1.5rem;
+      margin-block-end: 2rem;
+      border-block-end: 1px solid var(--border);
+    }
+
+    .app-badge {
+      display: inline-block;
+      margin-block-end: 0.75rem;
+      padding: 0.2rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background-color: var(--surface-muted);
+      color: var(--text-muted);
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.65rem, 1.2rem + 2vw, 2.25rem);
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+
+    .last-updated {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+    }
+
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.4rem);
+      line-height: 1.3;
+      text-wrap: balance;
+      padding-block-start: 1.25rem;
+      border-block-start: 1px solid var(--border);
+    }
+
+    p,
+    li {
+      text-wrap: pretty;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-inline-start: 1.5rem;
+    }
+
+    li + li {
+      margin-block-start: 0.5rem;
+    }
+
+    .callout {
+      margin: 1rem 0;
+      padding: 0.875rem 1rem;
+      background-color: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--accent);
+      border-radius: 0.375rem;
+    }
+
+    .callout p:last-child {
+      margin-block-end: 0;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-block-size: 2.75rem;
+      padding: 0.375rem 0.875rem;
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      background-color: var(--surface-muted);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    a:any-link {
+      color: var(--link);
+      text-underline-offset: 0.18em;
+    }
+
+    :where(a:any-link):focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+      border-radius: 0.25rem;
+    }
+
+    .page-footer {
+      margin-block-start: 2.5rem;
+      padding-block-start: 1.25rem;
+      border-block-start: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    .page-footer p {
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+
+      .page {
+        border: none;
+        padding: 0;
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <span class="app-badge">yt-publish</span>
+      <h1>Règles de Confidentialité – yt-publish</h1>
+      <p class="last-updated">
+        Dernière mise à jour : <time datetime="2026-12-02">02/12/2026</time>
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <p>
+          L’application <strong>yt-publish</strong> (ci-après « l'Application ») s'engage à protéger la vie privée de ses utilisateurs. Ces Règles de Confidentialité décrivent comment nous accédons, collectons, utilisons et protégeons vos données dans le cadre de votre utilisation des services de l'Application et de son intégration avec les services d'API de YouTube.
+        </p>
+        <p>
+          En utilisant l’Application, vous acceptez les pratiques décrites dans les présentes Règles de Confidentialité ainsi que les
+          <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">Conditions d'utilisation de YouTube</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2 id="section-1">1. Services d'API YouTube et Conditions Générales</h2>
+        <p>
+          L’Application utilise les services d'API officiels de YouTube (<span lang="en">YouTube API Services</span>) pour permettre l'interaction et la publication de contenus sur votre chaîne YouTube.
+        </p>
+        <p>En utilisant l’Application, vous acceptez d'être lié par :</p>
+        <ul>
+          <li>
+            Les <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">Conditions d'utilisation de YouTube</a> (<span lang="en">YouTube Terms of Service</span>).
+          </li>
+          <li>
+            Les règles de traitement des données de Google décrites dans les
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Règles de confidentialité de Google</a>.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 id="section-2">2. Données collectées et accédées</h2>
+        <p>
+          Dans le cadre du fonctionnement de l'Application et via l'authentification sécurisée Google <span lang="en">OAuth</span>, nous pouvons accéder aux données suivantes de votre compte Google / YouTube :
+        </p>
+        <ul>
+          <li>
+            <strong>Informations d'identification de la chaîne :</strong> Nom de la chaîne, identifiant unique de la chaîne (<span lang="en">Channel ID</span>), avatar, et statistiques publiques (nombre d'abonnés, nombre de vidéos).
+          </li>
+          <li>
+            <strong>Gestion des vidéos :</strong> [Optionnel - À adapter selon vos scopes : Par exemple : l'accès aux métadonnées des vidéos, aux playlists ou l'autorisation d'importer (uploader) des fichiers vidéo sur votre propre chaîne.]
+          </li>
+          <li>
+            <strong>Jetons d'authentification (<span lang="en">Tokens</span>) :</strong> Les jetons d'accès (<span lang="en">Access &amp; Refresh Tokens</span>) générés de manière sécurisée par Google pour maintenir la connexion et exécuter les actions que vous demandez.
+          </li>
+        </ul>
+        <div class="callout">
+          <p>
+            <strong>Important :</strong> L’Application ne vous demandera jamais et ne stockera jamais vos mots de passe Google ou YouTube.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2 id="section-3">3. Utilisation des données</h2>
+        <p>Les données collectées sont utilisées exclusivement pour :</p>
+        <ul>
+          <li>Assurer le fonctionnement technique et la liaison entre l’Application et votre chaîne YouTube.</li>
+          <li>Permettre [indiquez l'action principale, ex: la publication et la planification automatisées de vos vidéos sur votre chaîne].</li>
+          <li>Authentifier de manière sécurisée vos requêtes vers l'API YouTube.</li>
+        </ul>
+        <p>
+          Nous ne vendons, ne louons et ne partageons pas vos données ou les données de l'API YouTube à des tiers, à des fins publicitaires ou de profilage.
+        </p>
+      </section>
+
+      <section>
+        <h2 id="section-4">4. Stockage et Sécurité des Données</h2>
+        <ul>
+          <li>
+            <strong>Sécurité :</strong> Vos jetons d'autorisation (<span lang="en">OAuth Tokens</span>) sont chiffrés et stockés de manière hautement sécurisée.
+          </li>
+          <li>
+            <strong>Conservation des données :</strong> Vos données d'API YouTube ne sont pas conservées indéfiniment. En conformité avec les politiques de YouTube, aucune donnée d'API YouTube n'est conservée au-delà de 30 jours sans être rafraîchie ou mise à jour.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 id="section-5">5. Révocation des accès et suppression des données</h2>
+        <p>Vous conservez à tout moment le contrôle total des accès accordés à l’Application :</p>
+        <ul>
+          <li>
+            <strong>Révocation des accès via Google :</strong> Vous pouvez révoquer l'accès de l’Application à votre compte YouTube à tout moment en accédant à la page des
+            <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Paramètres de sécurité de votre compte Google</a>.
+          </li>
+          <li>
+            <strong>Suppression des données :</strong> Si vous déconnectez votre compte de l’Application ou si vous révoquez l'accès via Google, l’ensemble de vos jetons d'autorisation et des métadonnées de votre chaîne stockés dans nos bases de données seront immédiatement et définitivement supprimés sous 30 jours.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 id="section-6">6. Contact</h2>
+        <p>
+          Pour toute question concernant ces règles de confidentialité ou pour demander la suppression de vos données, vous pouvez nous contacter à l'adresse e-mail suivante :
+        </p>
+        <p>
+          <a class="contact-link" href="mailto:yann.ribemont@gmail.com">
+            <span aria-hidden="true">📧</span>
+            <span>yann.ribemont@gmail.com</span>
+          </a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>yt-publish — Règles de Confidentialité</p>
+    </footer>
+  </div>
+</body>
+</html>
